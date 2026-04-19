@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dispatcher", "Laba 4 Task 2.1\Dispatcher.csproj", "{AF84CAA4-4069-42EF-A211-C9AC2F570CD7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Controller", "Controller\Controller.csproj", "{83F42DE2-5862-4DA3-AEF1-DE9F048EEC81}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF84CAA4-4069-42EF-A211-C9AC2F570CD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF84CAA4-4069-42EF-A211-C9AC2F570CD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF84CAA4-4069-42EF-A211-C9AC2F570CD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF84CAA4-4069-42EF-A211-C9AC2F570CD7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83F42DE2-5862-4DA3-AEF1-DE9F048EEC81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83F42DE2-5862-4DA3-AEF1-DE9F048EEC81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83F42DE2-5862-4DA3-AEF1-DE9F048EEC81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83F42DE2-5862-4DA3-AEF1-DE9F048EEC81}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {50C4E210-C61B-4263-9080-9C152B4A670E}
+	EndGlobalSection
+EndGlobal
